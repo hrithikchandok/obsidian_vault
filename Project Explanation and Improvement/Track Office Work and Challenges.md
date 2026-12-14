@@ -64,7 +64,8 @@
 62. Worked on Video TO SOP feature where worked on Edit Description feature where i was seeing the issue with the frameid generation logic. It was current frameLenght+1 due to there was a chance of geerating the duplicate frameid . Due to this we can see the issue like description has been edieted to diff frame can be asssigned to diff frame . 
 63. To handle duplicate frame id generation i re wrote the complete frame id generation part with the new one where i am doing Max frame id till now generated +1 to make sure this frameid can never get duplicated . 
 64. Handle Production issue . Where all write request failed because the write index was in RED state . RootCause : Primary Node ran out of disk space , leaving a primary shard unavailable . with no replica , nothing could take over . Prevention AT least 1 replica , disk usage alerts , and index rollover and retention policies . 
-65. CSP : S3 presigned URLs not loading : Issue 
+65. CSP : S3 presigned URLs not loading : Issue Image and media from s3 Presigned URLS were not loading on the website . RootCaise The CSP in index.html didnt allow the s3 bucket domain , so the borwser blocked it . Added the QA , UAT , prod bucket to img-src, media-src,connect-src.
+66. 
 
 
   
