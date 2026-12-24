@@ -2,7 +2,7 @@
 
 | #   | Question                  | Status | Reference                   | Excail Draw Notes |
 | --- | ------------------------- | ------ | --------------------------- | ----------------- |
-| 1   | URL Shortener             |        |                             |                   |
+| 1   | URL Shortener             | ✅      | AlgoMaster                  | ✅                 |
 | 2   | Rate Limiter              |        |                             |                   |
 | 3   | News Feed / Timeline      |        |                             |                   |
 | 4   | Chat / Messaging          |        |                             |                   |
