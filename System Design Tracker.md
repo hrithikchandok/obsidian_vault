@@ -27,3 +27,15 @@
 | 8   | Notification Service   |        |           |             |
 | 9   | Food Ordering          |        |           |             |
 | 10  | Chess / Snake & Ladder |        |           |             |
+
+
+25 Dec 
+1. 5am ✅
+2. Naukri 
+3. Instahyre
+4. Hirist 
+5. linkedin 
+6. Email Outreach 
+7. Algo 1 pattern 
+8. SD 1 Pattern 
+9. LLD 1 Pattern 
