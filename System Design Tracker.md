@@ -31,8 +31,8 @@
 
 25 Dec 
 1. 5am ✅
-2. Naukri 
-3. Instahyre
+2. Naukri ✅
+3. Instahyre✅
 4. Hirist 
 5. linkedin 
 6. Email Outreach 
