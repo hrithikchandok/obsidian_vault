@@ -34,7 +34,7 @@
 2. Naukri ✅
 3. Instahyre✅
 4. WellFound✅
-5. Hirist 
+5. Hirist ✅
 6. linkedin 
 7. Email Outreach 
 8. Algo 1 pattern 
