@@ -37,6 +37,6 @@
 5. Hirist ✅
 6. linkedin 
 7. Email Outreach 
-8. Algo 1 pattern 
+8. Algo 1 pattern ✅
 9. SD 1 Pattern 
 10. LLD 1 Pattern 
