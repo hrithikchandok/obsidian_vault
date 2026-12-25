@@ -33,9 +33,10 @@
 1. 5am ✅
 2. Naukri ✅
 3. Instahyre✅
-4. Hirist 
-5. linkedin 
-6. Email Outreach 
-7. Algo 1 pattern 
-8. SD 1 Pattern 
-9. LLD 1 Pattern 
+4. WellFound✅
+5. Hirist 
+6. linkedin 
+7. Email Outreach 
+8. Algo 1 pattern 
+9. SD 1 Pattern 
+10. LLD 1 Pattern 
