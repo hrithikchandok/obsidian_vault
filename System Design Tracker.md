@@ -42,7 +42,7 @@
 10. LLD 1 Pattern 
 
 26 Dec 
-1. King Movie 
+1. King Movie  ✅
 2. System Design Real time Communication 
 3. LLD Basics 
-4. 
+4. DSA 1 Question 
