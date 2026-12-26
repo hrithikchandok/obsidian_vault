@@ -1142,7 +1142,9 @@
     "registry": [],
     "setupComplete": false
   },
-  "visualResources": {},
+  "visualResources": {
+    "list": false
+  },
   "width": "400",
   "wordWrappingDefault": 0,
   "zoomMax": 30,
