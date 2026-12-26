@@ -40,3 +40,9 @@
 8. Algo 1 pattern ✅
 9. SD 1 Pattern 
 10. LLD 1 Pattern 
+
+26 Dec 
+1. King Movie 
+2. System Design Real time Communication 
+3. LLD Basics 
+4. 
