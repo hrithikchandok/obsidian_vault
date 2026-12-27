@@ -46,3 +46,7 @@
 2. System Design Real time Communication 
 3. LLD Basics 
 4. DSA 1 Question 
+
+27 Dec 
+1. Kafka 
+2. System Design 
