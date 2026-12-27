@@ -48,5 +48,11 @@
 4. DSA 1 Question 
 
 27 Dec 
-1. Kafka 
-2. System Design 
+1. Kafka Interview Bunny Video  ✅
+2. Whats app System Design 
+3. Kafka basics Fun 
+4. LLD basics Fun 
+5. Mandir 
+6. Party 
+7. Dadi ghar 
+8. 
