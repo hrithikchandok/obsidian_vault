@@ -56,3 +56,11 @@
 6. Party 
 7. Dadi ghar 
 8. Bath ✅
+
+
+28 Dec 
+1. Design Real Time Communication System 
+2. DSA ✅
+3. LLD 
+4. Kafka Basic QUIZ
+5
