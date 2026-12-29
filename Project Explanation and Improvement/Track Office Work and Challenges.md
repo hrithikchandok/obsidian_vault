@@ -10,7 +10,7 @@
 9. Ssl certs issue 
 10. Role issue for the lambda . havent given putandpost _opensearch service policy 
 11. Raise expection in lambda . then message will not get proceed and the since we are not raising any expection sqs might delete that mssg . and we will lost the data
-12. Used S3 bucket . In python we were using some files. and in lambda there is a restriction of uploading large file . so first uplaod to s3 bucket and then import from s3 to lambda (faced while python library) . 
+12. Used S3 bucket . In python we were using some files. and in lambda there is a restriction of uploading large file . so first uplaod to s3 bucket and then import from s3 to lambda (faced while python library) . a
 13. Used Opensearch py library first in the lambda that was costing us very much space .than after seeing the estimation i have changed that by normal requests library . 
 14. Prod issues Rectified Logic for Excel, ppt, word, pdf. Timestamp as the key with description and the screenshot  .
 15. prod issue for tag value in SAP value . 
