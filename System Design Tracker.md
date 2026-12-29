@@ -65,7 +65,10 @@
 4. Kafka Basic QUIZ
 
 
-Leanring from 2026 
-Be happy and Be confident 
-No one is there for you have to do everything on my own 
-1 lakh for bhaiys 
+Time to Lock in 
+You have No One 
+Isq ka rhen dete hai 
+
+
+
+
