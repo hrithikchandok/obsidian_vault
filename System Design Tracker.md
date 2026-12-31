@@ -65,9 +65,14 @@
 4. Kafka Basic QUIZ
 
 
-Time to Lock in 
-You have No One 
-Isq ka rhen dete hai 
+31 Dec 
+1. Basic Oops ✅
+2. Basic Design Patterns 
+3. LLD Problems 
+4. System Design Real Time comments 
+5. Algomaster 1 DSA 
+6. Naukri 
+7. Instahyre✅
 
 
 
