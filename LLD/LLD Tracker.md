@@ -225,6 +225,42 @@ public class Main {
 Adapter Pattern 
 
 ![[Screenshot 2026-12-31 at 10.37.34 PM.png]]
+``` java 
+
+// Adaptee: Existing class with an incompatible interface (returns weight in Pounds)
+class WeightMachineInPounds {
+    public double getWeightInPounds() {
+        return 100.0;
+    }
+}
+
+// Target Interface: What the client expects (weight in Kilograms)
+interface WeightMachineAdapter {
+    double getWeightInKg();
+}
+
+// Adapter: Converts the Adaptee's interface into the Target interface
+class WeightMachineAdapterImpl implements WeightMachineAdapter {
+    private WeightMachineInPounds weightMachine;
+
+    public WeightMachineAdapterImpl(WeightMachineInPounds weightMachine) {
+        this.weightMachine = weightMachine;
+    }
+
+    @Override
+    public double getWeightInKg() {
+        return weightMachine.getWeightInPounds() * 0.45;
+    }
+}
+
+// Client
+public class Main {
+    public static void main(String[] args) {
+        WeightMachineAdapter adapter = new WeightMachineAdapterImpl(new WeightMachineInPounds());
+        System.out.println("Weight in Kg: " + adapter.getWeightInKg()); // 45.0
+    }
+}
+```
 
 Facade Design Pattern 
 
