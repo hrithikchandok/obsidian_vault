@@ -469,4 +469,65 @@ stock.setPrice(155.00);  // Both observers get notified
 
 
 State Machine Design 
+``` java 
+// State Interface
+interface TrafficLightState {
+    void next(TrafficLight light);
+}
 
+// Concrete State 1
+class RedState implements TrafficLightState {
+    @Override
+    public void next(TrafficLight light) {
+        System.out.println("RED - Stop");
+        light.setState(new GreenState());
+    }
+}
+
+// Concrete State 2
+class GreenState implements TrafficLightState {
+    @Override
+    public void next(TrafficLight light) {
+        System.out.println("GREEN - Go");
+        light.setState(new YellowState());
+    }
+}
+
+// Concrete State 3
+class YellowState implements TrafficLightState {
+    @Override
+    public void next(TrafficLight light) {
+        System.out.println("YELLOW - Slow down");
+        light.setState(new RedState());
+    }
+}
+
+// Context
+class TrafficLight {
+    private TrafficLightState state;
+
+    public TrafficLight() {
+        this.state = new RedState(); // Initial state
+    }
+
+    public void setState(TrafficLightState state) {
+        this.state = state;
+    }
+
+    public void change() {
+        state.next(this);
+    }
+}
+
+// Client
+public class Main {
+    public static void main(String[] args) {
+        TrafficLight light = new TrafficLight();
+
+        light.change(); // RED - Stop
+        light.change(); // GREEN - Go
+        light.change(); // YELLOW - Slow down
+        light.change(); // RED - Stop
+    }
+}
+```
