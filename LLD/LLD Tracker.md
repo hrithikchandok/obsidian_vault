@@ -160,6 +160,71 @@ Decorator Pattern
 ![[Screenshot 2026-12-31 at 10.33.36 PM.png]]
 
 
+``` java
+abstract class BasePizza {
+    public abstract int cost();
+}
+
+class FarmhousePizza extends BasePizza {
+    @Override
+    public int cost() {
+        return 200;
+    }
+}
+
+class MargheritaPizza extends BasePizza {
+    @Override
+    public int cost() {
+        return 100;
+    }
+}
+
+abstract class ToppingDecorator extends BasePizza {
+}
+
+class ExtraCheese extends ToppingDecorator {
+    BasePizza basePizza;
+
+    public ExtraCheese(BasePizza pizza) {
+        this.basePizza = pizza;
+    }
+
+    @Override
+    public int cost() {
+        return this.basePizza.cost() + 10;
+    }
+}
+
+class Mushroom extends ToppingDecorator {
+    BasePizza basePizza;
+
+    public Mushroom(BasePizza pizza) {
+        this.basePizza = pizza;
+    }
+
+    @Override
+    public int cost() {
+        return this.basePizza.cost() + 15;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        // Margherita + Extra Cheese
+        BasePizza pizza1 = new ExtraCheese(new MargheritaPizza());
+        System.out.println("Margherita + Extra Cheese: " + pizza1.cost()); // 110
+
+        // Farmhouse + Extra Cheese + Mushroom
+        BasePizza pizza2 = new Mushroom(new ExtraCheese(new FarmhousePizza()));
+        System.out.println("Farmhouse + Extra Cheese + Mushroom: " + pizza2.cost()); // 225
+    }
+}
+```
+
+
+
+
+
 Adapter Pattern 
 
 ![[Screenshot 2026-12-31 at 10.37.34 PM.png]]
