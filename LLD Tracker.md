@@ -34,5 +34,121 @@ Most Asked Design Pattern
 		2.Observer
 		3.State
 
-Singelton Design Pattern 
 
+Singelton Design Pattern 
+``` java
+class DatabaseConnection {
+  private static DatabaseConnection instance;
+
+  private DatabaseConnection() {
+    // Private constructor prevents external instantiation
+  }
+
+  public static DatabaseConnection getInstance() {
+    if (instance == null) {
+      instance = new DatabaseConnection();
+    }
+    return instance;
+  }
+
+  public void query(String sql) {
+    // Database operations
+  }
+}
+
+// Usage
+DatabaseConnection db = DatabaseConnection.getInstance();
+db.query("SELECT * FROM users");
+
+
+```
+
+Factory Design Pattern 
+~~~java
+interface Notification {
+  void send(String message);
+}
+
+class EmailNotification implements Notification {
+  public void send(String message) {
+    // Email sending logic
+  }
+}
+
+class SMSNotification implements Notification {
+  public void send(String message) {
+    // SMS sending logic
+  }
+}
+
+class NotificationFactory {
+  public static Notification create(String type) {
+    if (type.equals("email")) {
+      return new EmailNotification();
+    } else if (type.equals("sms")) {
+      return new SMSNotification();
+    }
+    throw new IllegalArgumentException("Unknown type");
+  }
+}
+
+// Usage
+Notification notif = NotificationFactory.create("email");
+notif.send("Hello");
+
+~~~
+
+Builder Design Pattern 
+~~~java class HttpRequest {
+  private String url;
+  private String method;
+  private Map<String, String> headers;
+  private String body;
+
+  private HttpRequest() {}
+
+  public static class Builder {
+    private HttpRequest request = new HttpRequest();
+
+    public Builder url(String url) {
+      request.url = url;
+      return this;
+    }
+
+    public Builder method(String method) {
+      request.method = method;
+      return this;
+    }
+
+    public Builder header(String key, String value) {
+      if (request.headers == null) {
+        request.headers = new HashMap<>();
+      }
+      request.headers.put(key, value);
+      return this;
+    }
+
+    public Builder body(String body) {
+      request.body = body;
+      return this;
+    }
+
+    public HttpRequest build() {
+      // Validate required fields
+      if (request.url == null) {
+        throw new IllegalStateException("URL is required");
+      }
+      return request;
+    }
+  }
+}
+
+// Usage
+HttpRequest request = new HttpRequest.Builder()
+  .url("https://api.example.com")
+  .method("POST")
+  .header("Content-Type", "application/json")
+  .body("{\"key\": \"value\"}")
+  .build();
+
+~~~~
