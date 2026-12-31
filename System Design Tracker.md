@@ -71,7 +71,7 @@
 3. LLD Problems 
 4. System Design Real Time comments 
 5. Algomaster 1 DSA 
-6. Naukri 
+6. Naukri ✅
 7. Instahyre✅
 
 
