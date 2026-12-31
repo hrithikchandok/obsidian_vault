@@ -162,3 +162,6 @@ Decorator Pattern
 Adapter Pattern 
 
 ![[Screenshot 2026-12-31 at 10.37.34 PM.png]]
+
+Facade Design Pattern 
+![[Screenshot 2026-12-31 at 10.41.38 PM.png]]
