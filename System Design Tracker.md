@@ -72,9 +72,6 @@ Isq ka rhen dete hai
 
 
 
- Creational Design Pattern 
- Singelton 
- Builder 
- Factory 
+
  
 
