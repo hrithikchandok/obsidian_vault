@@ -34,5 +34,4 @@ Most Asked Design Pattern
 		2.Observer
 		3.State
 
-	
-		
+Singelton Design 
