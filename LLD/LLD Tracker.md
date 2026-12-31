@@ -152,3 +152,8 @@ HttpRequest request = new HttpRequest.Builder()
   .build();
 
 ~~~~
+
+
+Decorator Pattern 
+
+![[Screenshot 2026-12-31 at 10.33.36 PM.png]]
