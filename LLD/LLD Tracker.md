@@ -388,6 +388,6 @@ cart.checkout(50.00);
 
 Observer Design Pattern 
 
-Observable  and Observer  . On state Change it will update the Observer .
+Observable  and Observer . On state Change it will update the Observer .
 
 
