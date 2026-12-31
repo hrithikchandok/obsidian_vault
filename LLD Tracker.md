@@ -28,10 +28,11 @@ Most Asked Design Pattern
     ***Structoral Design 
 		1.Adapter
 		2.Facade
-		3.Proxy
 		4.Decorator 
-		5.Composite
 	***Behavioral Design
-	1.Strategy 
-	2.
+		1.Strategy 
+		2.Observer
+		3.State
+
+	
 		
