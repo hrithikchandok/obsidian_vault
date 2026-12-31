@@ -7,7 +7,7 @@ Must Known Topics OOPS
 6. Abstract classes 
 7. 4 Pillars of Oops 
 	 1. Encapsulation 
-	 2. Abstarction 
+	 2. Abstraction 
 	 3. Inheritance 
 	 4. Polymorphism 
 8. Relationship 
@@ -21,7 +21,17 @@ Must Known Topics OOPS
 
 Most Asked Design Pattern 
 
-Creational Design 
-Singleton 
-Factory 
-Builder 
+	***Creational Design 
+		1.Singleton 
+		2.Factory
+		3.Builder 
+    ***Structoral Design 
+		1.Adapter
+		2.Facade
+		3.Proxy
+		4.Decorator 
+		5.Composite
+	***Behavioral Design
+	1.Strategy 
+	2.
+		
