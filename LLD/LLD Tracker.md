@@ -215,14 +215,11 @@ public class Main {
         System.out.println("Margherita + Extra Cheese: " + pizza1.cost()); // 110
 
         // Farmhouse + Extra Cheese + Mushroom
-        BasePizza pizza2 = new Mushroom(new ExtraCheese(new FarmhousePizza()));
+        BasePizza pizza2 = new Mushroom(new ExtraCheese(new  FarmhousePizza()));
         System.out.println("Farmhouse + Extra Cheese + Mushroom: " + pizza2.cost()); // 225
     }
 }
 ```
-
-
-
 
 
 Adapter Pattern 
@@ -230,4 +227,69 @@ Adapter Pattern
 ![[Screenshot 2026-12-31 at 10.37.34 PM.png]]
 
 Facade Design Pattern 
+
 ![[Screenshot 2026-12-31 at 10.41.38 PM.png]]
+~~~java 
+// Subsystem 1
+class TV {
+    void turnOn() { System.out.println("TV is ON"); }
+    void turnOff() { System.out.println("TV is OFF"); }
+}
+
+// Subsystem 2
+class SoundSystem {
+    void turnOn() { System.out.println("Sound System is ON"); }
+    void setVolume(int level) { System.out.println("Volume set to " + level); }
+    void turnOff() { System.out.println("Sound System is OFF"); }
+}
+
+// Subsystem 3
+class Lights {
+    void dim() { System.out.println("Lights dimmed"); }
+    void brighten() { System.out.println("Lights brightened"); }
+}
+
+// Facade: Hides the complexity of multiple subsystems behind simple methods
+class HomeTheaterFacade {
+    private TV tv;
+    private SoundSystem sound;
+    private Lights lights;
+
+    public HomeTheaterFacade(TV tv, SoundSystem sound, Lights lights) {
+        this.tv = tv;
+        this.sound = sound;
+        this.lights = lights;
+    }
+
+    public void watchMovie() {
+        lights.dim();
+        tv.turnOn();
+        sound.turnOn();
+        sound.setVolume(20);
+        System.out.println("Movie started!");
+    }
+
+    public void endMovie() {
+        tv.turnOff();
+        sound.turnOff();
+        lights.brighten();
+        System.out.println("Movie ended!");
+    }
+}
+
+// Client
+public class Main {
+    public static void main(String[] args) {
+        HomeTheaterFacade homeTheater = new HomeTheaterFacade(
+            new TV(),
+            new SoundSystem(),
+            new Lights()
+        );
+
+        homeTheater.watchMovie();
+        System.out.println("---");
+        homeTheater.endMovie();
+    }
+}
+~~~
+
