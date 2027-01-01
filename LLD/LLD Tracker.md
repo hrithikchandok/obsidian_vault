@@ -29,13 +29,15 @@ Most Asked Design Pattern
 		1.Adapter
 		2.Facade
 		4.Decorator 
+		5.Composite  //Need to add 
 	***Behavioral Design
 		1.Strategy 
 		2.Observer
 		3.State
+		4.Command // need to add 
 
 
-Singelton Design Pattern 
+Singleton Design Pattern 
 ``` java
 class DatabaseConnection {
   private static DatabaseConnection instance;
