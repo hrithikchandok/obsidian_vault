@@ -538,5 +538,6 @@ Design Principles
 2. KISS (Keep it simple stupid )
 3. YAGNI (You don't gonna need it )
 4. Law of Demeter / Least knowledge / talk to your immediate Friends 
-5. Separation of Concerns 
-6. 
+5. Separation of Concerns (SoC)
+6. Coupling and Cohesion 
+7. Composition over Inheritance 
