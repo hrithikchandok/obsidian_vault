@@ -539,5 +539,8 @@ Design Principles
 3. YAGNI (You don't gonna need it )
 4. Law of Demeter / Least knowledge / talk to your immediate Friends 
 5. Separation of Concerns (SoC)
-6. Coupling and Cohesion 
+6. Coupling and Cohesion (Aim for Low Coupling and High Cohesion )
 7. Composition over Inheritance 
+
+Notes 
+*Cohesion means -> ==how tightly the methods, fields, and responsibilities inside a single class or module belong together toward one clear purpose==.* 
