@@ -537,4 +537,6 @@ Design Principles
 1. DRY (Don't repeat yourself)
 2. KISS (Keep it simple stupid )
 3. YAGNI (You don't gonna need it )
-4. 
+4. Law of Demeter / Least knowledge / talk to your immediate Friends 
+5. Separation of Concerns 
+6. 
