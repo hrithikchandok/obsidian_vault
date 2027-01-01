@@ -544,3 +544,4 @@ Design Principles
 
 Notes 
 *Cohesion means -> ==how tightly the methods, fields, and responsibilities inside a single class or module belong together toward one clear purpose==.* 
+
